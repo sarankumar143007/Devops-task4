@@ -4,3 +4,5 @@ This is my Third modification
 This is my fourth modification
 
 Feature 1 - First modified
+Feature 1 - Second modified
+
